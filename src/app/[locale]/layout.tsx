@@ -85,8 +85,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title:
-      "Abbas Admin Dashboard | Next.js Dashboard by Abbas Aslam",
+    title: "Abbas Admin Dashboard | Next.js Dashboard by Abbas Aslam",
     description:
       "Lightweight dashboard starter with sidebar, navbar, settings drawer, dark/light mode, i18n and 90+ reusable UI components",
     images: ["/og-image.png"],

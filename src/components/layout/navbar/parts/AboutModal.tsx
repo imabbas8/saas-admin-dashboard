@@ -47,7 +47,9 @@ export const AboutModal = ({ closeModal, returnFocusRef }: AboutModalProps) => {
           <DialogDescription asChild>
             <div className="text-primaryText text-base md:text-sm 1xl:text-base w-full text-left">
               <p className="mb-4 text-base md:text-sm 1xl:text-base">
-                Abbas Admin Dashboard is a modern admin dashboard customized by Abbas Aslam (DebugFlow), based on an open-source MIT-licensed dashboard starter by{" "}
+                Abbas Admin Dashboard is a modern admin dashboard customized by
+                Abbas Aslam (DebugFlow), based on an open-source MIT-licensed
+                dashboard starter by{" "}
                 <Link
                   href="https://github.com/imabbas8"
                   target="_blank"
@@ -158,8 +160,33 @@ export const AboutModal = ({ closeModal, returnFocusRef }: AboutModalProps) => {
               </Link>
             </div>
           </div>
-<p className="mt-4 text-base md:text-sm">Contact Abbas Aslam: <Link href="https://wa.me/923019680302" target="_blank" className="text-coloredLinkText hover:underline">WhatsApp</Link> · <Link href="https://www.instagram.com/im_abbas8/" target="_blank" className="text-coloredLinkText hover:underline">Instagram</Link> · <Link href="https://www.threads.com/@im_abbas8" target="_blank" className="text-coloredLinkText hover:underline">Threads</Link></p>
-                  </div>
+          <p className="mt-4 text-base md:text-sm">
+            Contact Abbas Aslam:{" "}
+            <Link
+              href="https://wa.me/923019680302"
+              target="_blank"
+              className="text-coloredLinkText hover:underline"
+            >
+              WhatsApp
+            </Link>{" "}
+            ·{" "}
+            <Link
+              href="https://www.instagram.com/im_abbas8/"
+              target="_blank"
+              className="text-coloredLinkText hover:underline"
+            >
+              Instagram
+            </Link>{" "}
+            ·{" "}
+            <Link
+              href="https://www.threads.com/@im_abbas8"
+              target="_blank"
+              className="text-coloredLinkText hover:underline"
+            >
+              Threads
+            </Link>
+          </p>
+        </div>
       </DialogContent>
     </Dialog>
   );
